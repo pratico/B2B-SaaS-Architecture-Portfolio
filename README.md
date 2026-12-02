@@ -1,5 +1,5 @@
 # 🚀 B2B SaaS Architecture & Middleware Portfolio
-**Antoniangelo Flore** — *Software Architect & Senior Backend Engineer (Node.js) | ETL & B2B Automation*
+**Antoniangelo Flore** — *Senior Backend & ETL Architect (Node.js) | B2B Software Architect*
 
 🇬🇧 / 🇺🇸 **ENGLISH** | [🇮🇹 Vai alla versione in Italiano](#-italiano)
 
@@ -8,12 +8,12 @@
 
 ---
 
-## ⚙️ The Engine: B2B DLQ Hub (Asynchronous Resilience Gateway)
+## ⚙️ The Engine: B2B DLQ Hub & Gateway (Asynchronous Choke Point)
 A centralized middleware in **Node.js / Express / MySQL** designed to absorb the ETL (Extract, Transform, Load) and webhook load of e-commerce platforms and web agencies, acting as an asynchronous shield between client APIs and external services.
 
 - **The Problem:** Agency and store servers crash under API traffic spikes or lose orders due to third-party endpoint failures (Data Pollution).
-- **The Solution:** Zero-Trust architecture with Rate Limiting, Single-Flight locking, Multi-Workspace SHA-256/HMAC isolation, and intelligent routing.
-- **Fault Tolerance (Amazon Filter):** Native implementation of **Dead-Letter Queue (DLQ)** and **Idempotent Atomic Replay**. No logistics payload, order, or lead is ever lost if an external server goes offline—failed payloads are persisted locally and replayed safely.
+- **The Solution:** Zero-Trust architecture with Rate Limiting, Single-Flight locking, unified authentication, and intelligent routing.
+- **Fault Tolerance (Amazon Filter):** Native implementation of **Dead-Letter Queue (DLQ)** and **Idempotency**. No logistics payload, order, or lead is ever lost if an external server goes offline—failed payloads are persisted locally and replayed asynchronously.
 
 ---
 
@@ -25,19 +25,20 @@ High-throughput streaming ETL engine (**Node.js / Express / MySQL**) built to sa
 
 ---
 
-## 🛡️ Zero-PII Local Automation, DevOps & Real-Time Dashboards
-Privacy-first Linux microservices, **Vue 3 + TypeScript** operational UIs, and native **Chrome Extensions (Manifest V3)** engineered for deterministic local processing.
+## 🛡️ Zero-PII Local Document Intelligence & Stealth B2B Automation
+Privacy-first Linux microservices and native **Chrome Extensions (Manifest V3)** engineered for deterministic local processing and automated B2B operations.
 
-- **Web Terminal Hub (Node.js + Vue 3 / TypeScript + Socket.IO):** Local Linux multi-shell orchestrator (`node-pty`, `xterm.js`) featuring a real-time aaPanel-style telemetry dashboard (CPU/RAM/Load via `/metrics` namespace, Chart.js, and `/proc` port discovery) in Vite Island Architecture.
-- **Zero-PII Local-OCR & Document Workflows:** Local Linux OCR (`pdftotext`, `tesseract-ocr`) for sensitive corporate PDFs (**DocVault**) and Zero-PII AI resume tailoring (**ATS CV & Job Application Hub**), ensuring personal or confidential data never leaves the private machine.
+- **Zero-PII Local-OCR Pipeline (DocVault):** Extracts structured metadata, deadlines, and compliance data from sensitive corporate PDFs/scans using 100% local Linux OCR engines (`pdftotext`, `tesseract-ocr`), guaranteeing zero sensitive documents ever leave the private server.
 - **B2B Lead Qualification & Outreach CRM:** Native Chrome Extension (MV3) + Node.js/MySQL daemon performing stealth DOM ingestion from public business directories, automated company-size segmentation, and time-boxed SMTP/LinkedIn outreach with randomized anti-ban pacing.
 
 ---
 
 ### 🧪 Zero-Risk Evaluation (100% Asynchronous — No Calls Needed)
-Want to verify output quality on your own data? Send a **messy 50-row sample** from a supplier CSV/XML/JSON feed via [antoniangeloflore.com](https://antoniangeloflore.com) — I will clean, normalize, and enrich it with SEO descriptions **for free within 24 hours**.
+Want to verify output quality on your own data? **Request a free 50-row test** via the contact form on [antoniangeloflore.com](https://antoniangeloflore.com) — I will reply directly by email so you can share your messy **CSV/XML/JSON** sample, and I will return it cleaned, normalized, and SEO-enriched **within 24 hours**.
 
-📫 **Contacts:** For custom ETL pipelines, webhook stabilization, or White-Label licensing, visit [antoniangeloflore.com](https://antoniangeloflore.com) (*video demos are in Italian with English CC; technical delivery is available in English*) or connect on [LinkedIn](https://www.linkedin.com/in/antoniangelo-f-30003622/).
+🔒 **Proprietary Software Asset (All Rights Reserved)**: This repository serves as a functional and architectural showcase within the Professional Portfolio (https://antoniangeloflore.com — **note:** *video demos are currently in Italian; both the portfolio portal and B2B technical delivery are available in English*). For operational security and NDA compliance, the source code and internal packaging are not publicly exposed.
+
+📫 **Contacts:** For custom ETL pipelines, webhook stabilization, or White-Label licensing, visit [antoniangeloflore.com](https://antoniangeloflore.com) or connect on [LinkedIn](https://www.linkedin.com/in/antoniangelo-f-30003622/).
 
 ---
 
@@ -49,12 +50,12 @@ Want to verify output quality on your own data? Send a **messy 50-row sample** f
 
 ---
 
-## ⚙️ Il Motore: B2B DLQ Hub (Gateway Asincrono di Resilienza)
+## ⚙️ Il Motore: B2B DLQ Hub & Gateway (Choke Point Asincrono)
 Un middleware centralizzato in **Node.js / Express / MySQL** progettato per assorbire il carico ETL (Extract, Transform, Load) e webhook di e-commerce e agenzie web, agendo come scudo asincrono tra le API dei clienti e i servizi esterni.
 
 - **Il Problema:** I server delle agenzie crashano sotto i picchi di chiamate API o perdono ordini per guasti di servizi terzi (Data Pollution).
-- **La Soluzione:** Architettura Zero-Trust con Rate Limiting, Single-Flight Pattern, isolamento Multi-Workspace SHA-256/HMAC e instradamento intelligente.
-- **Tolleranza ai Guasti (Filtro Amazon):** Implementazione nativa di **Dead-Letter Queue (DLQ)** e **Replay Atomico Idempotente**. Nessun dato logistico, ordine o lead viene mai perso se un server esterno va offline: i payload falliti vengono salvati su DB locale e riprocessati in sicurezza.
+- **La Soluzione:** Architettura Zero-Trust con Rate Limiting, Single-Flight Pattern, autenticazione unificata e instradamento intelligente.
+- **Tolleranza ai Guasti (Filtro Amazon):** Implementazione nativa di **Dead-Letter Queue (DLQ)** e **Idempotenza**. Nessun dato logistico, ordine o lead viene mai perso se un server esterno va offline: i payload falliti vengono salvati su DB locale e riprocessati in modo idempotente.
 
 ---
 
@@ -66,16 +67,15 @@ Motore ETL in streaming ad alte prestazioni (**Node.js / Express / MySQL**) prog
 
 ---
 
-## 🛡️ Automazione Locale Zero-PII, DevOps & Dashboard Real-Time
-Microservizi Linux privacy-first, interfacce operative **Vue 3 + TypeScript** ed **Estensioni Chrome native (Manifest V3)** progettati per l'elaborazione deterministica locale.
+## 🛡️ Document Intelligence Locale Zero-PII & Automazione B2B
+Microservizi Linux privacy-first ed **Estensioni Chrome native (Manifest V3)** progettati per l'elaborazione deterministica locale e l'automazione B2B.
 
-- **Web Terminal Hub (Node.js + Vue 3 / TypeScript + Socket.IO):** Orchestratore multi-terminale Linux (`node-pty`, `xterm.js`) con dashboard di telemetria real-time stile aaPanel (CPU/RAM/Load su namespace `/metrics`, Chart.js e rilevazione porte via `/proc`) in Island Architecture con Vite.
-- **Workflow Documentali Locali Zero-PII:** Pipeline OCR 100% locale su Linux (`pdftotext`, `tesseract-ocr`) per documenti riservati (**DocVault**) e motore CV ATS con prompt AI anonimizzati (**ATS CV & Job Application Hub**), garantendo che nessun dato personale o sensibile lasci mai la macchina privata.
+- **Pipeline Local-OCR Zero-PII (DocVault):** Estrae metadati strutturati, scadenze e dati amministrativi da PDF e scansioni aziendali riservate utilizzando motori OCR 100% locali su Linux (`pdftotext`, `tesseract-ocr`), garantendo che nessun documento sensibile lasci mai il server privato.
 - **B2B Lead Qualification & Outreach CRM:** Estensione Chrome nativa (MV3) + demone Node.js/MySQL per l'acquisizione dati da directory pubbliche, qualifica automatica per dimensione aziendale e invio cadenzato con pacing randomizzato anti-ban.
 
 ---
 
 ### 🧪 Prova a Rischio Zero (100% Asincrono — Zero Call)
-Vuoi verificare la qualità dell'output sui tuoi tracciati reali? Invia un **campione sporco di 50 righe** (CSV/XML/JSON) tramite [antoniangeloflore.com](https://antoniangeloflore.com): lo bonifico, normalizzo e arricchisco con descrizioni SEO **gratuitamente entro 24 ore**.
+Vuoi verificare la qualità dell'output sui tuoi tracciati reali? **Richiedi il test gratuito su 50 righe** dal form contatti di [antoniangeloflore.com](https://antoniangeloflore.com): ti risponderò via email per ricevere il tuo campione sporco (**CSV/XML/JSON**) e restituirtelo bonificato, normalizzato e arricchito SEO **gratuitamente entro 24 ore**.
 
-📫 **Contatti:** Per pipeline ETL su misura, messa in sicurezza webhook o licenze White-Label, visita [antoniangeloflore.com](https://antoniangeloflore.com) o connettiti su [LinkedIn](https://www.linkedin.com/in/antoniangelo-f-30003622/).
+📫 **Contatti:** Per pipeline ETL su misura, messa in sicurezza webhook o licenze White-Label, visita [antoniangeloflore.com](https://antoniangeloflore.com) o collegati su [LinkedIn](https://www.linkedin.com/in/antoniangelo-f-30003622/).
