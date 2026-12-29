@@ -56,15 +56,15 @@ Privacy-oriented Linux microservices and native **Chrome Extensions (Manifest V3
 ---
 
 ### 🧪 Technical Evaluation & Live Walkthroughs
-To protect proprietary IP and production infrastructure, live URLs and commercial source code are not publicly exposed.
+To protect proprietary IP and production infrastructure, live URLs and source code are not publicly exposed.
 
 - **For Recruiters & Engineering Teams:** Full live demonstrations on **AWS EC2 (Docker Compose)** and **Linux VPS (PM2)**, along with private code walkthroughs, are available via **screen-sharing during technical interviews**.
-- **For B2B Architecture Inquiries:** If you need to evaluate custom ETL pipelines, webhook resilience (DLQ/idempotency), or White-Label licensing, reach out via [antoniangeloflore.com](https://antoniangeloflore.com) to schedule a technical assessment.
+- **For Engineering Roles & Technical Inquiries:** Reach out via [antoniangeloflore.com](https://antoniangeloflore.com) for Full-Remote Backend/ETL positions or targeted technical collaborations (ETL pipelines, webhook resilience, DLQ/idempotency).
 
+🔒 **Proprietary Software Asset (All Rights Reserved):** This repository is part of my Professional Portfolio ([antoniangeloflore.com](https://antoniangeloflore.com) — *note: video demos are currently in Italian; both the portfolio portal and technical documentation are available in English*). Source code and internal packaging are kept private for operational security and NDA compliance.
 
-🔒 **Proprietary Software Asset (All Rights Reserved):** This repository is part of my Professional Portfolio ([antoniangeloflore.com](https://antoniangeloflore.com) — *note: video demos are currently in Italian; both the portfolio portal and B2B technical delivery are available in English*). Source code and internal packaging are kept private for operational security and NDA compliance.
+📫 **Contacts:** For Full-Remote engineering roles or targeted technical collaborations, visit [antoniangeloflore.com](https://antoniangeloflore.com) or connect on [LinkedIn](https://www.linkedin.com/in/antoniangelo-f-30003622/).
 
-📫 **Contacts:** For Full-Remote engineering roles, custom ETL pipelines, webhook stabilization, or White-Label licensing, visit [antoniangeloflore.com](https://antoniangeloflore.com) or connect on [LinkedIn](https://www.linkedin.com/in/antoniangelo-f-30003622/).
 
 ---
 
@@ -125,12 +125,11 @@ Microservizi Linux privacy-first ed **Estensioni Chrome native (Manifest V3)** p
 ---
 
 ### 🧪 Valutazione Tecnica & Demo Live
-Per tutela della proprietà intellettuale e sicurezza dell'infrastruttura, gli URL live e il codice sorgente commerciale non sono esposti pubblicamente.
+Per tutela della proprietà intellettuale e sicurezza dell'infrastruttura, gli URL live e il codice sorgente non sono esposti pubblicamente.
 
 - **Per Recruiter e Team Tecnici:** Dimostrazioni dal vivo su **AWS EC2 (Docker Compose)** e **Linux VPS (PM2)**, insieme al walkthrough privato del codice, sono disponibili **in condivisione schermo durante i colloqui tecnici**.
-- **Per Richieste Architetturali B2B:** Per valutare pipeline ETL su misura, messa in sicurezza webhook (DLQ/idempotenza) o licenze White-Label, puoi contattarmi tramite [antoniangeloflore.com](https://antoniangeloflore.com) per un confronto tecnico mirato.
-
+- **Per Selezione & Confronto Tecnico:** Per posizioni Backend/ETL Full-Remote (anche L.68/99) o collaborazioni tecniche mirate (pipeline ETL, resilienza webhook, DLQ/idempotenza), puoi contattarmi tramite [antoniangeloflore.com](https://antoniangeloflore.com).
 
 🔒 **Asset Software Proprietario (Tutti i diritti riservati):** Questo repository fa parte del Portfolio Professionale ([antoniangeloflore.com](https://antoniangeloflore.com)). Per sicurezza operativa e conformità NDA, il codice sorgente e il packaging interno non sono esposti pubblicamente.
 
-📫 **Contatti:** Per ruoli Full-Remote (anche L.68/99), pipeline ETL su misura, messa in sicurezza webhook o licenze White-Label, visita [antoniangeloflore.com](https://antoniangeloflore.com) o collegati su [LinkedIn](https://www.linkedin.com/in/antoniangelo-f-30003622/).
+📫 **Contatti:** Per ruoli Full-Remote (anche L.68/99) o collaborazioni tecniche mirate, visita [antoniangeloflore.com](https://antoniangeloflore.com) o collegati su [LinkedIn](https://www.linkedin.com/in/antoniangelo-f-30003622/).
